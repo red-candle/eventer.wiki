@@ -1,16 +1,13 @@
-"User Story Map"
-"Manage events","","","","",""
-"Search/Choose tags","","","","",""
-"Show result","","","","",""
-"Show clicked event details","","","","",""
-"Show interest of event","","","","",""
-"Create an event","","","","",""
-"Edit an event","","","","",""
-"Delete an event","","","","",""
-"What event do i want to list","","","","",""
-"","","","","",""
-"Click on the event","","","","",""
-"","","","","",""
+* Manage events
+    * Create an event
+    * Edit an event
+    * Delete an event
+* Search/Choose tags
+    * What event do i want to list
+* Show result
+* Show clicked event details
+    * Click on the event
+* Show interest of event
 "As an event manager, I want to be able to create an event so that enthusiasts can find it.","","","","",""
 "As an event manager, I want to be able to edit my events so that I can adjust information or correct errors.","","","","",""
 "As an event manager, I want to be able to delete or disable an event to indicate that it is no longer available.","","","","",""
