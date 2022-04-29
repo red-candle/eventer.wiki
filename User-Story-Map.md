@@ -16,15 +16,15 @@
 * Show result
     * ..
         * ..
-            * (1) Som Jazzentusiast vill jag kunna få en lista på event beroende på mina taggar för att kunna se mer information om vad som verkar intressant.
+            * (1) As a jazz enthusiast, I want to see a list of events based on my selected search terms so that I can pick one that seems interesting.
+            * (2) As a jazz enthusiast, I want to see a pretty list of events based on my selected search terms so that I can pick one that seems interesting.
 ---
 * Show clicked event details
     * Click on the event
         * ..
-            * (1) Som Jazzentusiast vill jag kunna klicka på eventet av intresse för att ta mig till en mer detaljerad vy.
-            * (2) Som Jazzentusiast vill jag kunna få en snygg lista på event beroende på mina taggar för att kunna se mer information om vad som verkar intressant.
+            * (1) As a jazz enthusiast, I want to select an event to see more information about it.
 ---
 * Show interest of event
     * ..
         * ..
-            * (2) Som Jazzentusiast vill jag kunna gilla eventet för att visa arrangören att det finns ett intresse.
+            * (2) As a jazz enthusiast, I want to "like" an event so that I can show the event manager that people are interested.
