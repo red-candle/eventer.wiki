@@ -10,8 +10,8 @@
     * What event do i want to list
         * Som IFK supporter vill jag se när IFK spelar så att jag kan se matchen live.
         * Som Jazzentusiast vill jag kunna hitta långa improvisationssessioner så att jag blir lyckling.
-        * Som K-pop fan vill jag kunna festa loss för att få träffa andra Kpop fan.
             * (1) Som Jazzentusiast vill jag välja vad, var och när eventet är så att jag kan se resultatet på var.
+        * Som K-pop fan vill jag kunna festa loss för att få träffa andra Kpop fan.
 ---
 * Show result
     * ..
