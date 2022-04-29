@@ -8,10 +8,10 @@
 ---
 * Search/Choose tags
     * What event do i want to list
-        * Som IFK supporter vill jag se när IFK spelar så att jag kan se matchen live.
-        * Som Jazzentusiast vill jag kunna hitta långa improvisationssessioner så att jag blir lyckling.
-            * (1) Som Jazzentusiast vill jag välja vad, var och när eventet är så att jag kan se resultatet på var.
-        * Som K-pop fan vill jag kunna festa loss för att få träffa andra Kpop fan.
+        * As an IFK supporter, I want to know when IFK is playing so that I can see the game live.
+        * As a jazz enthusiast, I want to find long improvisation sessions to boost my happiness.
+            * (1) As a jazz enthusiast, I want to filter events based on what, where and when so that I can find ones that fit my preferences.
+        * As a K-pop fan, I want to find parties in order to meet other fans.
 ---
 * Show result
     * ..
